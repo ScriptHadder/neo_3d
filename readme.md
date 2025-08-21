@@ -2,25 +2,17 @@
   <img src="logo.png" alt="Neo3D" width="180"/>
 </p>
 
-<h1 align="center">ArizDesign - Sistema Web</h1>
+<h1 align="center">Neo3D - Sistema Web</h1>
 
 <p align="center">
-  <b>Site desenvolvido por Renan Mestre para Guilherme Ariz</b>
+  <b>Site desenvolvido por Renan Mestre</b>
 </p>
 
 ---
 
 ## 📋 Sobre o Projeto
 
-O sistema Neo3D foi desenvolvido para apresentar e divulgar os serviços de modelagem e impressão 3D oferecidos pela empresa, permitindo que clientes e empresas entrem em contato de forma prática e segura.
-
----
-
-## 👤 Proprietário
-
-- **Nome:** Guilherme Ariz  
-- **Profissão:** Tecnólogo em Mecatrônica  
-- **Função:** Fundador e responsável pelo negócio
+Sistema desenvolvido para encomendas de modelagens 3D.
 
 ---
 
@@ -74,5 +66,5 @@ Para dúvidas ou sugestões, entre em contato pelo formulário do site ou direta
 ---
 
 <p align="center">
-  <b>ArizDesign &copy; 2025 - Todos os direitos reservados</b>
+  <b>Neo3D &copy; 2025 - Todos os direitos reservados</b>
 </p>
